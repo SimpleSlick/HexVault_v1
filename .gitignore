@@ -1,0 +1,9 @@
+backend/.env
+backend/__pycache__
+frontend/__pycache__
+frontend/pages/__pycache__
+backend/HexVault-api
+paletteLink.csv
+paletteStorage.csv
+tags.csv
+*.pyc
