@@ -131,7 +131,7 @@ class SearchPage(QWidget):
         if not query:
             return
         try:
-            response = requests.get("http://localhost:8000/search", params={"query": query})
+            response = requests.get("https://hexvault-api.onrender.com/search", params={"query": query})
             if response.status_code == 200:
                 self.display_results(response.json())
             else:
